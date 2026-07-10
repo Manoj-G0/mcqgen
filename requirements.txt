@@ -1,5 +1,7 @@
-ollama
+langchain_ollama
 langchain
 streamlit
-python-dotenv
+python_dotenv
 PyPDF2
+
+-e .

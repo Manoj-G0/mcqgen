@@ -1,0 +1,5 @@
+langchain_ollama
+langchain
+streamlit
+python_dotenv
+PyPDF2

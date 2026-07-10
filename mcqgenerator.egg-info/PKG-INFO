@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: mcqgenerator
+Version: 0.0.1
+Author: Manoj Kumar M
+Author-email: manojkumarmiriyala34@gmail.com
+Requires-Dist: langchain_ollama
+Requires-Dist: langchain
+Requires-Dist: streamlit
+Requires-Dist: python_dotenv
+Requires-Dist: PyPDF2
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
