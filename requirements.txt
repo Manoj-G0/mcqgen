@@ -1,7 +1,9 @@
 langchain_ollama
 langchain
 streamlit
-python_dotenv
+python-dotenv
 PyPDF2
+huggingface_hub
+langchain_huggingface
 
 -e .
